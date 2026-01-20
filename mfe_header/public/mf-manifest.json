@@ -1,0 +1,79 @@
+{
+  "id": "mfeHeader",
+  "name": "mfeHeader",
+  "metaData": {
+    "name": "mfeHeader",
+    "type": "app",
+    "globalName": "mfeHeader",
+    "buildInfo": {
+      "buildVersion": "1.0.0",
+      "buildName": "mfeHeader"
+    },
+    "remoteEntry": {
+      "name": "remoteEntry.js",
+      "type": "module"
+    },
+    "types": {
+      "path": "./types/index.d.ts",
+      "name": "mfeHeader",
+      "zip": "",
+      "api": ""
+    },
+    "publicPath": "http://localhost:4000/"
+  },
+  "exposes": [
+    {
+      "id": "mfeHeader:Header",
+      "name": "Header",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": []
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "path": "./Header",
+      "dev": {
+        "path": "./Header.tsx"
+      }
+    },
+    {
+      "id": "mfeHeader:HeaderNative",
+      "name": "HeaderNative",
+      "assets": {
+        "js": {
+          "async": [],
+          "sync": []
+        },
+        "css": {
+          "async": [],
+          "sync": []
+        }
+      },
+      "path": "./HeaderNative",
+      "dev": {
+        "path": "./Header.native.tsx"
+      }
+    }
+  ],
+  "shared": [
+    {
+      "id": "react",
+      "name": "react",
+      "version": "18.2.0",
+      "requiredVersion": "^18.0.0",
+      "singleton": true
+    },
+    {
+      "id": "react-dom",
+      "name": "react-dom",
+      "version": "18.2.0",
+      "requiredVersion": "^18.0.0",
+      "singleton": true
+    }
+  ],
+  "remotes": []
+}

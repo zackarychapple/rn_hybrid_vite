@@ -1,0 +1,16 @@
+.mf-header {
+  display: flex;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e0e0e0;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.mf-header__title {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 0 16px;
+  flex: 1;
+  color: #333333;
+}
