@@ -1,0 +1,5 @@
+{
+  "watch": ["metro.config.js", "rnef.config.mjs"],
+  "ext": "js,mjs",
+  "delay": "2000"
+}

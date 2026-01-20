@@ -1,0 +1,7 @@
+source 'https://rubygems.org'
+
+# Ruby 4.0 compatibility
+gem 'nkf'  # Replaces kconv (removed in Ruby 3.4+)
+
+# CocoaPods
+gem 'cocoapods', '~> 1.16'
